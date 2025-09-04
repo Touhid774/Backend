@@ -1,5 +1,6 @@
 const express = require("express");
 const User = require("./Routes/user")
+const Categories = require("./Routes/category")
 const bodyParser = require('body-parser')
 const mongoose = require("mongoose")
 const app = express()
@@ -27,10 +28,14 @@ app.use((req, res, next) => {
 
 
 app.use("/user",User)
+app.use("/categories",Categories)
 
 
 app.listen(port ,()=>{
     console.log(`Api running ${port}`)
 })
 
-//touhid 
+
+
+
+
